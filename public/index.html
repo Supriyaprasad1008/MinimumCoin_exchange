@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Minimum Coin Change</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="card">
+<h2>Minimum Coin Change</h2>
+<div id="auth">
+<input id="name" placeholder="Name (for register)" />
+<input id="email" placeholder="Email" />
+<input id="password" placeholder="Password" type="password" />
+<button id="register">Register</button>
+<button id="login">Login</button>
+</div>
+
+
+<div id="app" style="display:none;">
+<p id="welcome"></p>
+<input id="amount" placeholder="Amount (e.g. 93)" />
+<input id="denoms" placeholder="Denominations (comma) e.g. 50,20,10,5,2,1" />
+<label><input type="radio" name="alg" value="greedy" checked /> Greedy</label>
+<label><input type="radio" name="alg" value="dp" /> DP</label>
+<button id="compute">Compute</button>
+<pre id="out"></pre>
+<button id="logout">Logout</button>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
